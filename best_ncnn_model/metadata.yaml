@@ -1,0 +1,28 @@
+description: Ultralytics best model trained on /kaggle/working/dataset_merged/data.yaml
+author: Ultralytics
+date: '2026-05-09T07:52:07.489444'
+version: 8.4.48
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 320
+- 320
+names:
+  0: book
+  1: chair
+  2: person
+  3: crosswalk
+  4: door
+  5: desk
+  6: stair
+  7: table
+  8: stop
+  9: go
+args:
+  batch: 1
+  half: false
+channels: 3
+end2end: false
